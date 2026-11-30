@@ -204,6 +204,23 @@ Description: Desktop client for gomuks -- a Matrix client
 
 Package: pinger
 Architecture: amd64
+Version: 0.50
+Priority: optional
+Section: net
+Maintainer: Pinger <pinger@localhost>
+Depends: libgtk-4-1, libwebkitgtk-6.0-4
+Filename: pool/main/Pinger-0.50-linux-amd64.deb
+Size: 12882024
+MD5sum: 980c4ef500a58e57c187371726ff6455
+SHA1: b10cfc7dd6aba09ea13df187f58b001b8ac721dc
+SHA256: 3dbecc8f28050332b257788228b63afec7db10f8346f91710ac89f411c55b5dc
+SHA512: 4d737051bd3191684ae86e03aa643a7aff6ad21ce8e1c402e33cd563ad1c9e93b2fbe3f3dc1e2f6b56ec84eb623331c081d24e7264bf8c9df53b083a01b59b1a
+Description: Desktop client for gomuks -- a Matrix client
+ Pinger is a desktop client for gomuks, a Matrix client with
+ SQLite caching and media storage.
+
+Package: pinger
+Architecture: amd64
 Version: 0.1.7
 Priority: optional
 Section: net
